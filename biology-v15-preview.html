@@ -1,0 +1,4 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>斑点叶插画校对</title><style>html,body{margin:0;background:#edf0df}canvas{display:block;max-width:500px;width:100vw;height:100dvh;margin:auto}</style><canvas aria-label="放大的斑点叶插画"></canvas><script src="/yi-ke-juzi/orchard-biology.js"></script><script>
+// Isolated illustration preview: no game storage or progress is read or written.
+const canvas=document.querySelector('canvas');function draw(){const dpr=Math.min(devicePixelRatio||1,2);canvas.width=canvas.clientWidth*dpr;canvas.height=canvas.clientHeight*dpr;const c=canvas.getContext('2d');c.scale(canvas.width/400,canvas.height/720);OrchardBiology.drawSampleLeaf(c);}addEventListener('resize',draw);draw();
+</script></html>

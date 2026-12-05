@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>第四关复核画面校对</title>
+<style>body{margin:0;background:#dfe6cf;font:14px 'Microsoft YaHei',sans-serif;color:#365d3e;display:flex;justify-content:center;gap:24px;padding:20px}figure{margin:0;width:400px}figcaption{padding:8px 0}canvas{display:block;width:400px;height:720px;border-radius:16px}</style>
+<script src="orchard-opening.js"></script><script src="orchard-adventure.js"></script><script src="orchard-biology.js"></script><script src="orchard-art.js"></script>
+<figure><figcaption>幼树复核：上方无过程文字，头顶无光圈</figcaption><canvas id="weather" width="400" height="720"></canvas></figure>
+<figure><figcaption>果实交接：三个标签居中，人物遮挡标签</figcaption><canvas id="handover" width="400" height="720"></canvas></figure>
+<script>
+(async()=>{
+ const images={};await Promise.all(['weather-v5','sorting-v5','lin-review-cycle-v20','fruit-A','fruit-B','fruit-C','lin'].map(id=>new Promise(resolve=>{const im=new Image();im.onload=()=>{images[id]=im;resolve()};im.onerror=resolve;im.src='/yi-ke-juzi/assets/orchard-game/'+OrchardAdventure.assetFile(id)})));
+ for(const kind of ['weather','handover']){
+  const G=OrchardAdventure,s=G.initial();s.joined=true;s.intro.finished=true;s.screen='level';s.current=4;s.completed=[1,2,3];
+  const r=s.runs[3];r.timeSeen=true;r.step=kind==='weather'?1:2;r.talk=G.chapters[3].steps[r.step].lines.length;r.puzzle={camera:'wide',reviewStage:'running',found:['drain','left','right','top'],handoverReviewed:true};s.notebook.classified=['A','B','C'];
+  const v=G.view(s);v.animationElapsed=3500;OrchardArt.draw(document.getElementById(kind).getContext('2d'),400,720,v,images,3500);
+ }
+})();
+</script></html>

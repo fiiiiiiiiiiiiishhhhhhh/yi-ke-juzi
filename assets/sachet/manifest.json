@@ -1,0 +1,167 @@
+{
+  "date": "2026-10-17",
+  "attachmentCount": 21,
+  "uniqueCount": 16,
+  "duplicateCount": 5,
+  "deduplication": "SHA256 exact content; similar but different source photos retained",
+  "naming": "Image-inferred display names, not botanical authentication. Tentative names preserved explicitly.",
+  "references": [
+    "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents25.html",
+    "https://library.hkbu.edu.hk/electronic/libdbs/mmd/"
+  ],
+  "entries": [
+    {
+      "attachment": 1,
+      "source": "D:\\照片\\微信图片_20261014215105_6434_1136.jpg",
+      "id": "material-01",
+      "sha256": "a20acb03d4a158795e65c2494fdf96d56902cd5b26e627c89b0222ff996050e5",
+      "name": "藿香",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 2,
+      "source": "D:\\照片\\微信图片_20261014215106_6435_1136.jpg",
+      "id": "material-02",
+      "sha256": "e4b4508aa5faf1b56aa61affbcef1b78ea7bc705d53f206c4bd3cdcb5db3a849",
+      "name": "川芎",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 3,
+      "source": "D:\\照片\\微信图片_20261014215108_6436_1136.jpg",
+      "id": "material-03",
+      "sha256": "6c42124f1b1dda1b619fd1c94ab92db6303e24e7dff08ccc6cb137791a538b81",
+      "name": "肉桂",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 4,
+      "source": "D:\\照片\\微信图片_20261014215109_6437_1136.jpg",
+      "id": "material-04",
+      "sha256": "378a967051f513c5b1b65f31202046bef7895916e28d393a69c40f448d8d6fc6",
+      "name": "砂仁",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 5,
+      "source": "D:\\照片\\微信图片_20261014215110_6438_1136.jpg",
+      "id": "material-05",
+      "sha256": "f2b16854ddd8abe41d8e6b02fa65e54d31b96b6e3d0c38c452ecfe822ddcae1c",
+      "name": "小茴香",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 6,
+      "source": "D:\\照片\\微信图片_20261014215112_6439_1136.jpg",
+      "id": "material-06",
+      "sha256": "aa1ff48f365e00936aeba18b92052fbff6598979599abf8719625b3b42d9f754",
+      "name": "丁香",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 7,
+      "source": "D:\\照片\\微信图片_20261014215113_6440_1136.jpg",
+      "id": "material-07",
+      "sha256": "405b764ea17f845b078d114e3bbf64d540784bbeca44208a12f038cd06b4e1ff",
+      "name": "白芷",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 8,
+      "source": "D:\\照片\\微信图片_20261014215114_6441_1136.jpg",
+      "id": "material-08",
+      "sha256": "2ead192e74b4238912951cd20b9de7ce52b6da74c18f79bac0c1e2334846f3ef",
+      "name": "苍术",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 9,
+      "source": "D:\\照片\\微信图片_20261014215117_6442_1136.jpg",
+      "id": "material-09",
+      "sha256": "2f0e54be56d388738a5e9b6b77153c53b93db7951643584f6a9724b3d71261f3",
+      "name": "檀香",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 10,
+      "source": "D:\\照片\\微信图片_20261014215120_6443_1136.jpg",
+      "id": "material-10",
+      "sha256": "728ff162b52bb73175dc12193560ab6a5cb661d9ec66088abb4b57fb8daac14f",
+      "name": "白术",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 11,
+      "source": "D:\\照片\\微信图片_20261014215121_6444_1136.jpg",
+      "id": "material-11",
+      "sha256": "f157747b5e1815650f0b8ff7e0bc6a065cc663cad334f94a38743f9acfa280a5",
+      "name": "白豆蔻",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 12,
+      "source": "D:\\照片\\微信图片_20261014215059_6429_1136.jpg",
+      "id": "material-12",
+      "sha256": "f675d539c920ca28ac6efa2e035c31b4dfb305f5f5703a5524de1d1b8698f2aa",
+      "name": "玫瑰花",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 13,
+      "source": "D:\\照片\\微信图片_20261014215101_6430_1136.jpg",
+      "id": "material-13",
+      "sha256": "f3bd6e4bb7bb4e6b8fc6a291413c9883f2166a2aff152e3e4b13705d33999536",
+      "name": "紫苏叶",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 14,
+      "source": "D:\\照片\\微信图片_20261014215102_6431_1136.jpg",
+      "id": "material-14",
+      "sha256": "f7c32b910aeb2143fac2cd10949611a2b5c7ac4e6101411a42cffa78166d73be",
+      "name": "艾叶",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 15,
+      "source": "D:\\照片\\微信图片_20261014215103_6432_1136.jpg",
+      "id": "material-15",
+      "sha256": "4feecd9b52f1ffa5b00bb56f9e40afe93b4f518fc57bfbc83ac857cecc324500",
+      "name": "薄荷",
+      "nameStatus": "image-inferred"
+    },
+    {
+      "attachment": 16,
+      "source": "D:\\照片\\微信图片_20261014215104_6433_1136.jpg",
+      "id": "material-16",
+      "sha256": "4d34cb3b44adb8b2c214a6ceb57d2b2b832cb66b5e6276c82b9c2fed44237483",
+      "name": "佩兰",
+      "nameStatus": "tentative"
+    },
+    {
+      "attachment": 17,
+      "source": "D:\\照片\\微信图片_20261014215112_6439_1136.jpg",
+      "duplicateOf": 6
+    },
+    {
+      "attachment": 18,
+      "source": "D:\\照片\\微信图片_20261014215113_6440_1136.jpg",
+      "duplicateOf": 7
+    },
+    {
+      "attachment": 19,
+      "source": "D:\\照片\\微信图片_20261014215114_6441_1136.jpg",
+      "duplicateOf": 8
+    },
+    {
+      "attachment": 20,
+      "source": "D:\\照片\\微信图片_20261014215117_6442_1136.jpg",
+      "duplicateOf": 9
+    },
+    {
+      "attachment": 21,
+      "source": "D:\\照片\\微信图片_20261014215120_6443_1136.jpg",
+      "duplicateOf": 10
+    }
+  ]
+}

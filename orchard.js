@@ -1,0 +1,28 @@
+// Shared code-native illustrations for the orchard nursery.
+function orchardIcon(name) {
+  return `<img class="og-icon" src="/yi-ke-juzi/assets/orchard-icons/${name}.svg" alt="" width="22" height="22" aria-hidden="true">`;
+}
+function orchardSoilArt(wet) {
+  return `<svg viewBox="0 0 260 150" class="og-soil-art" role="img" aria-label="${wet ? '湿润的深色土壤' : '偏干的松散土壤'}"><ellipse cx="130" cy="112" rx="104" ry="25" fill="#DFD5BC"/><path d="M35 86 67 46l44 7 36-15 56 27 25 34-56 25-75-1Z" fill="${wet ? '#79533C' : '#BC9169'}"/><path d="m35 86 55 9 43-20 43 17 52 7-56 25-75-1Z" fill="${wet ? '#634630' : '#A97D57'}"/><g fill="${wet ? '#AD8968' : '#D4B38F'}"><ellipse cx="83" cy="68" rx="12" ry="5"/><ellipse cx="149" cy="58" rx="9" ry="4"/><ellipse cx="179" cy="79" rx="14" ry="5"/><ellipse cx="120" cy="99" rx="8" ry="4"/><circle cx="59" cy="83" r="4"/><circle cx="195" cy="99" r="4"/></g>${wet ? '<g fill="#A9CBC1"><path d="M145 20c0 0-12 15-12 21a12 12 0 0 0 24 0c0-6-12-21-12-21Z"/><ellipse cx="92" cy="84" rx="7" ry="3"/></g>' : '<g fill="none" stroke="#79533C" stroke-width="2" stroke-linecap="round"><path d="m102 61 11 10-5 12m49 7 10 6-5 7m-86-9 6 7"/></g>'}</svg>`;
+}
+function orchardCanArt() {
+  return `<svg viewBox="0 0 90 75" class="og-can" aria-hidden="true"><path d="M31 28C9 9 1 47 26 47" fill="none" stroke="#71918A" stroke-width="7"/><path d="m28 25 36 3-4 33c-7 5-23 5-30 0Z" fill="#8AA79B"/><path d="m61 39 20-15 5 5-20 25" fill="#71918A"/><path d="m77 22 10 9" stroke="#56766E" stroke-width="6" stroke-linecap="round"/><path d="m33 27 29 2" stroke="#AAC1AE" stroke-width="5" stroke-linecap="round"/><path d="M38 38v15" stroke="#B8D0BA" stroke-width="4" stroke-linecap="round"/></svg>`;
+}
+function orchardTreeArt(stage, moisture, name = '', decor = {}) {
+  const potColor = decor.pot === 'leaf-pot' ? '#7F9A78' : '#BD8966', potShade = decor.pot === 'leaf-pot' ? '#678368' : '#AC7959', potRim = decor.pot === 'leaf-pot' ? '#AAC1A0' : '#D2AA83';
+  const leaf = (x, y, scale, angle, color = '#749558') => `<g transform="translate(${x} ${y}) rotate(${angle}) scale(${scale})"><path d="M0 0C-14-43-61-55-79-43-71-6-29 14 0 0Z" fill="${color}"/><path d="M-1-1-62-35" fill="none" stroke="#4C7549" stroke-width="2.2" stroke-linecap="round" opacity=".6"/><path d="m-29-17-2-13m-12 5-13 2" fill="none" stroke="#4C7549" stroke-width="1.3" opacity=".35"/></g>`;
+  return `<g class="og-tree-drawing"><ellipse cx="350" cy="585" rx="128" ry="24" fill="#657C3D" opacity=".19"/>
+  ${decor.picnic ? '<g transform="translate(87 527) rotate(-8)"><path d="m0 18 158-12 42 67-166 8Z" fill="#E5B78A"/><path d="m16 38 164-11M28 59l163-11M42 15l25 65m11-68 28 66m12-70 25 66" stroke="#FFF0D0" stroke-width="7"/><ellipse cx="105" cy="40" rx="24" ry="12" fill="#F8E7BB"/><circle cx="98" cy="34" r="11" fill="#EBAC55"/><circle cx="115" cy="37" r="9" fill="#EFA047"/></g>' : ''}
+  <path d="m255 490 22 86c36 25 116 25 149 0l22-86Z" fill="${potColor}"/><path d="m374 503-5 85c23-2 44-7 57-12l22-86Z" fill="${potShade}"/><path d="m284 517 12 49" stroke="${decor.pot === 'leaf-pot' ? '#B5CAA4' : '#D6AC87'}" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="350" cy="489" rx="101" ry="31" fill="${potRim}"/><ellipse cx="350" cy="484" rx="88" ry="24" fill="${moisture < 45 ? '#B18760' : '#795B42'}"/>
+  <g fill="${moisture < 45 ? '#D0AF88' : '#9E805F'}"><ellipse cx="296" cy="483" rx="9" ry="4"/><ellipse cx="390" cy="486" rx="12" ry="3"/><ellipse cx="330" cy="496" rx="8" ry="3"/></g>
+  <path d="M346 485c5-86 9-173 18-260" fill="none" stroke="#98774D" stroke-width="12" stroke-linecap="round"/><path d="M352 421c-20-22-43-30-61-45m63 0c27-23 50-51 64-74m-59 27c-28-30-47-54-61-79m62 34c19-10 33-26 43-42" fill="none" stroke="#9F8056" stroke-width="8" stroke-linecap="round"/>
+  ${leaf(297, 377, 1, -2)}${leaf(299, 376, .8, -112, '#8BA568')}${leaf(420, 301, 1.1, 140, '#65894F')}${leaf(418, 300, .8, 40, '#89A567')}${leaf(299, 251, .9, 4, '#7D9D5B')}${leaf(403, 242, .8, 145, '#83A160')}${leaf(363, 274, .8, 75, '#608749')}
+  <g fill="#496441"><circle cx="341" cy="452" r="3"/><circle cx="357" cy="452" r="3"/></g><path d="M345 464q6 5 11-2" fill="none" stroke="#496441" stroke-width="2.5" stroke-linecap="round"/>
+  ${stage === 1 ? '<g class="og-new-growth"><path d="M365 227c-13-15-6-33 3-40 14 15 17 30-3 40Z" fill="#B9CF7D"/><path d="m366 222 1-22" stroke="#7FA354" stroke-width="2"/></g>' : ''}
+  ${stage === 2 ? `<g class="og-new-growth">${leaf(365, 226, .55, 80, '#B3CD76')}<path d="M365 226q12-16 18-39" fill="none" stroke="#94AE5E" stroke-width="3"/></g>` : ''}
+  ${stage >= 3 ? `<g class="og-new-growth">${leaf(365, 226, 1.2, 114, '#B3CE75')}<path d="M413 140v-9m17 26 9-3m-51-15-5-7" fill="none" stroke="#E8C16D" stroke-width="3" stroke-linecap="round"/></g>` : ''}
+  <path d="M339 534c8-13 21-11 27-6-1 12-13 19-27 6Z" fill="#E6CDA3"/><path d="m340 534 19-3" stroke="#A58053" stroke-width="1.5"/>
+  ${name ? `<g transform="translate(456 499) rotate(7)"><path d="M28 25v58" stroke="#A1885D" stroke-width="7"/>${decor.sign === 'orange-sign' ? '<path d="M-23-7H89a56 47 0 0 1-112 0Z" fill="#F0B26A" stroke="#D79448" stroke-width="3"/><path d="M-17-2H83" stroke="#FFE5AD" stroke-width="4"/>' : '<rect x="-18" y="-2" width="102" height="36" rx="4" fill="#EBDEB3" stroke="#CDBB8C" stroke-width="2"/>'}<text x="33" y="22" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="${Array.from(name).length > 5 ? 11 : 15}" fill="#6D7650">${String(name).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))}</text></g>` : ''}
+  </g>`;
+}

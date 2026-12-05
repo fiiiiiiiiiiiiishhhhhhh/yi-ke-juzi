@@ -1,0 +1,34 @@
+/* Storefront type and components. The game keeps its own visual system. */
+body:not(.orchard-route){--sans:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--serif:var(--sans);--green:#385842;--orange:#DD813E;--brown:#60442F;--ink:#4B4E42;font-family:var(--sans);line-height:1.6}
+body:not(.orchard-route) :is(h1,h2,h3,.brand,.price,.page-head h1,.merch-detail-copy h1,.product-information h1,.home-products-head h2,.og-home-entry h2){font-family:var(--sans);letter-spacing:0;font-weight:600}
+body:not(.orchard-route) :is(button,input,textarea,select){font-family:var(--sans)}
+body:not(.orchard-route) :is(.brand small,.eyebrow){letter-spacing:1px}
+body:not(.orchard-route) .brand{font-size:22px;font-weight:650}
+body:not(.orchard-route) :is(.home-function-copy b,.home-products-head h2,.product h3,.merch-card h2){font-weight:600}
+body:not(.orchard-route) .page-head h1{font-size:30px;line-height:1.4}
+body:not(.orchard-route) .btn{border-radius:12px;font-weight:600;letter-spacing:0;min-height:44px}
+body:not(.orchard-route) .btn.orange{background:#D97938;border-color:#D97938}
+body:not(.orchard-route) .input{border-radius:10px;background:#fffdf7;font-size:14px}
+body:not(.orchard-route) :is(.home-functions,.og-home-entry,.box){border-radius:14px}
+body:not(.orchard-route) .bottom-nav a{flex:1;min-width:0;letter-spacing:0;font-size:11px}
+body:not(.orchard-route) .bottom-nav .selected{color:#385842;font-weight:650}
+.family-creative-shelf{margin:28px 0 32px}.family-creative-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.family-creative-heading small{font-size:11px;color:var(--orange)}.family-creative-heading h2{font-size:23px!important;margin:4px 0}.family-creative-heading p{font-size:12px;color:var(--muted);margin:5px 0}.family-creative-heading>a{white-space:nowrap;font-size:12px;color:var(--green)}.family-creative-products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.family-creative-product{display:grid;grid-template-columns:120px 1fr;align-items:center;gap:18px;border:1px solid var(--line);border-radius:16px;padding:18px;background:#EEF1E6;overflow:hidden}.family-creative-product:nth-child(2){background:#FAEDDC}.family-creative-product>img{display:block;width:120px;height:130px;object-fit:contain;mix-blend-mode:multiply}.family-creative-product b{font-size:18px}.family-creative-product p{font-size:12px;margin:9px 0;color:var(--ink);line-height:1.8}.family-creative-product span{font-size:12px;font-weight:600;color:var(--green)}
+.family-review-note{margin:18px 0 4px;border:1px dashed var(--border);border-radius:12px;padding:14px;background:var(--paper)}.family-review-note b{display:block;font-size:13px}.family-review-note p{font-size:11px;line-height:1.8;color:var(--muted);margin:6px 0}.family-review-note button{border:0;background:transparent;color:var(--green);font-weight:600;padding:6px 0;min-height:36px}
+.family-attachment{font-size:12px;line-height:1.8;white-space:pre-wrap;color:var(--green);background:#edf1e7;border-radius:10px;padding:12px;margin:10px 0}
+body:not(.orchard-route) .family-page :is(h1,h2,legend){font-family:var(--sans)}body:not(.orchard-route) .family-page-head h1{font-size:30px;line-height:1.4}
+@media(max-width:650px){body:not(.orchard-route) .brand{font-size:20px}.family-creative-shelf{margin:22px 0}.family-creative-heading{align-items:start}.family-creative-heading h2{font-size:20px!important}.family-creative-heading p{font-size:11px}.family-creative-heading>a{font-size:11px;padding-top:6px}.family-creative-products{gap:10px}.family-creative-product{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:14px}.family-creative-product>img{width:100%;height:125px}.family-creative-product b{font-size:15px}.family-creative-product p{font-size:11px;margin:7px 0}.family-creative-product span{font-size:11px}body:not(.orchard-route) .family-page-head h1{font-size:25px}.family-product-link{margin:20px 0;font-size:12px;line-height:1.8}}
+
+/* Standalone gift mall: one title and one explicit exit. */
+body.mall-route>.demo-bar,body.mall-route>header,body.mall-route>.brand-nav,body.mall-route>footer{display:none!important}
+body.mall-route .bottom-nav [data-tab="home"],body.my-route>.bottom-nav{display:none!important}
+body.mall-route main{padding-top:0}
+.mall-top{height:72px;margin:0 auto;padding:12px 24px;width:100%;max-width:1200px;display:grid;grid-template-columns:90px minmax(0,1fr) 90px;align-items:center;border:0;border-bottom:1px solid #e7e3d5;background:#faf7ef;position:sticky;top:0;z-index:31}
+body .mall-top h1{margin:0;text-align:center;font-size:24px;line-height:1.5;color:#385842;font-weight:600}
+.workspace-exit{justify-self:start;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:8px 12px;border:1px solid #dedfcd;border-radius:20px;color:#526b46;background:#f0f0e2;font-size:12px;line-height:1.4;white-space:nowrap;text-decoration:none}
+.workspace-exit span{font-size:18px;line-height:1}
+.mall-top+.shop-catalog{margin-top:18px}
+body.my-route{padding-bottom:90px}
+@media(max-width:650px){.mall-top{height:64px;padding:10px 16px;grid-template-columns:68px minmax(0,1fr) 68px}body .mall-top h1{font-size:21px}.workspace-exit{font-size:11px;gap:5px;padding:7px 10px}}
+
+/* Uploaded stationery photos are sideways; rotate their display consistently everywhere. */
+img[src$="orchard-journal-v1.webp"],img[src$="orchard-clipboard-v1.webp"],img[src$="citrus-ruler-bookmark-v1.webp"],img[src$="citrus-memo-set-v1.webp"]{rotate:90deg;object-fit:contain!important}
